@@ -38,7 +38,7 @@ export default function About() {
             }}
           >
             <span>◆ {profile.location}</span>
-            <span>◆ 12+ years of experience</span>
+            <span>◆ +14 years of experience</span>
             <span>◆ Fluent in 4 languages</span>
           </div>
         </div>

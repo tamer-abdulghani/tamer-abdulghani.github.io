@@ -1,16 +1,16 @@
-import { certifications, education, publications } from '../data/portfolio';
+import { awards, certifications, education, publications } from '../data/portfolio';
 import type { CSSProperties } from 'react';
 import SectionTitle from './SectionTitle';
-import { GraduationIcon, BuildingIcon, CheckIcon, QuillIcon, LinkExternalIcon } from './icons';
+import { GraduationIcon, BuildingIcon, CheckIcon, QuillIcon, LinkExternalIcon, StarIcon } from './icons';
 
 export default function Education() {
   return (
-    <section id="education" style={{ background: 'var(--color-bg-subtle)' }}>
+    <section id="education">
       <div className="container">
         <SectionTitle
           eyebrow="Formation & Recognition"
           title="Education & Credentials"
-          subtitle="Academic background and professional certifications"
+          subtitle="Academic background, certifications and recognition"
           icon={<GraduationIcon />}
         />
 
@@ -88,6 +88,68 @@ export default function Education() {
                 </div>
               ))}
             </div>
+
+            {awards.length > 0 && (
+              <>
+                <h3
+                  style={{
+                    fontFamily: 'var(--font-serif)',
+                    fontStyle: 'italic',
+                    fontSize: '1.35rem',
+                    marginTop: '2.5rem',
+                    marginBottom: '1.5rem',
+                    color: 'var(--color-text)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '0.6rem',
+                  }}
+                >
+                  <span className="inline-icon" style={{ color: 'var(--color-accent)' }}>
+                    <StarIcon />
+                  </span>
+                  Awards
+                </h3>
+                <div style={{ display: 'grid', gap: '1.25rem' }}>
+                  {awards.map((a) => (
+                    <div
+                      key={a.title + a.date}
+                      style={{
+                        paddingLeft: '1.25rem',
+                        borderLeft: '2px solid var(--color-accent)',
+                      }}
+                    >
+                      <div
+                        style={{
+                          fontFamily: 'var(--font-mono)',
+                          fontSize: '0.75rem',
+                          color: 'var(--color-accent)',
+                          letterSpacing: '0.06em',
+                          marginBottom: '0.25rem',
+                        }}
+                      >
+                        {a.date}
+                      </div>
+                      <div
+                        style={{
+                          fontFamily: 'var(--font-serif)',
+                          fontSize: '1.05rem',
+                          fontWeight: 600,
+                          color: 'var(--color-text)',
+                          marginBottom: '0.15rem',
+                        }}
+                      >
+                        {a.title}
+                      </div>
+                      {a.detail && (
+                        <div style={{ color: 'var(--color-text-soft)', fontStyle: 'italic', fontSize: '0.92rem' }}>
+                          {a.detail}
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
           </div>
 
           {/* Certifications column */}

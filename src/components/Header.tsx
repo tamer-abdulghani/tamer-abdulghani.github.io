@@ -5,7 +5,6 @@ import { profile } from '../data/portfolio';
 const NAV = [
   { href: '#about', label: 'About' },
   { href: '#experience', label: 'Experience' },
-  { href: '#highlights', label: 'Highlights' },
   { href: '#skills', label: 'Skills' },
   { href: '#education', label: 'Credentials' },
   { href: '#contact', label: 'Contact' },

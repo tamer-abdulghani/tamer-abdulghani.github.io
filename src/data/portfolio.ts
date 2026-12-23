@@ -31,72 +31,99 @@ export interface Publication {
   venue?: string;
 }
 
-export interface Highlight {
+export interface Award {
   title: string;
-  description: string;
-  tech: string[];
+  detail?: string;
+  date: string;
 }
 
 export const profile = {
   name: 'Tamer Abdulghani',
-  title: 'AI Domain Architect',
-  tagline: [
-    'From application code to enterprise AI architecture: twelve years across software, data and cloud.',
-    'Today I own the AI architecture of a global asset manager, and still turn ideas into production applications.',
-  ],
+  title: 'Tech Lead & AI Domain Architect',
   location: 'Paris, France',
   github: 'https://github.com/tamer-abdulghani',
   linkedin: 'https://www.linkedin.com/in/tamer-abdulghani',
   credentials: ['MSc · Innovative Information Systems', 'Azure Solutions Architect Expert', 'CKAD'],
-  bio: `More than twelve years across software engineering and system architecture, with a focus on enterprise AI and GenAI platform development in EU-regulated financial services. I hold a Master of Science in Innovative Information Systems from Université Toulouse 1 Capitole.
+  bio: `+14 years of experience across software engineering and system architecture, specializing in enterprise AI and GenAI platforms in EU-regulated financial services.
 
-My work spans agentic AI architectures, AI governance frameworks, and Azure AI/MLOps implementations, always grounded in scalable software engineering, DevSecOps discipline, and cloud-native design. I stay hands-on, building the pipelines, templates, and reference architectures that teams rely on.
+Practical experience building agentic and multi-agent systems, RAG and MCP integrations, with AI security, governance and compliance built in. Strong background in cloud-native architecture, data engineering pipelines and DevSecOps on Azure, and in owning AI domain architecture.
 
-I design agentic systems with humans in the loop: agents prepare the work, people approve it. Security and compliance are designed in, not added before release.`,
+MSc in Innovative Information Systems; Azure Solutions Architect Expert and CKAD certified.`,
 };
 
 export const skills: SkillGroup[] = [
   {
-    category: 'AI & GenAI',
+    category: 'Architecture & Governance',
     items: [
-      'Azure OpenAI',
-      'Semantic Kernel',
-      'Agentic AI',
-      'Multi-Agent Systems',
-      'MCP',
-      'RAG',
-      'LLM Evaluation & Guardrails',
-      'Model Benchmarking',
+      'AI Domain Architecture',
+      'Technology Roadmap',
+      'Architecture Standards',
+      'Design Authority',
+      'Technology Assessments',
+      'TOGAF',
       'AI Governance',
       'EU AI Act · DORA · GDPR',
-      'MLOps',
-      'MLflow',
+      'Compliance by Design',
     ],
   },
   {
-    category: 'Architecture & Leadership',
-    items: ['Architecture Governance', 'Technology Evaluation', 'Platform as Product', 'Technical Mentoring'],
+    category: 'Leadership & Delivery',
+    items: [
+      'Technical Leadership',
+      'Stakeholder Management',
+      'Vendor Management',
+      'Communities of Practice',
+      'Platform as Product',
+      'Agile Delivery',
+      'Innovation',
+    ],
+  },
+  {
+    category: 'AI & GenAI',
+    items: [
+      'RAG',
+      'Agentic AI',
+      'Multi-Agent Systems',
+      'Agent Harness',
+      'Agent Frameworks',
+      'MCP',
+      'A2A',
+      'Agent Skills',
+      'AI Control Plane',
+      'Vector Databases & Indexes',
+      'Ontology & Semantic Models',
+      'AI Evaluation',
+      'MLOps · MLflow',
+    ],
+  },
+  {
+    category: 'AI Security',
+    items: [
+      'AI Guardrails',
+      'AI Threat Protection',
+      'Agent Identity & Access',
+      'Secure Agent Runtime',
+      'AI Auditability',
+    ],
   },
   {
     category: 'Cloud & Platform',
-    items: ['Azure', 'Kubernetes', 'AKS', 'Databricks', 'Data Lake', 'Cosmos DB', 'Azure Functions'],
+    items: ['Azure', 'Kubernetes', 'AKS', 'Databricks', 'Data Lake', 'Redis Cache', 'Azure Functions'],
   },
   {
-    category: 'Software Engineering',
+    category: 'Engineering',
+    items: ['C#', '.NET', 'Python', 'Java', 'TypeScript', 'React', 'ASP.NET MVC', 'Domain-Driven Design'],
+  },
+  {
+    category: 'Data',
     items: [
-      'C#',
-      '.NET',
-      'Python',
-      'Java',
-      'TypeScript',
-      'React',
-      'ASP.NET MVC',
-      'Event-Driven & Distributed Systems',
+      'Apache Spark',
+      'Data Ingestion',
+      'Transformation',
+      'Data Quality',
+      'Orchestration',
+      'Storage & Serving',
     ],
-  },
-  {
-    category: 'Data & Big Data',
-    items: ['Apache Spark', 'Scala', 'Cassandra', 'MongoDB', 'Elasticsearch', 'SQL Server'],
   },
   {
     category: 'DevSecOps',
@@ -105,117 +132,61 @@ export const skills: SkillGroup[] = [
       'Azure DevOps',
       'Docker',
       'Terraform',
-      'Policy as Code',
-      'Zero-Trust',
-      'Security Scanning',
+      'JFrog (Supply Chain)',
+      'Datadog (Observability)',
     ],
   },
   {
     category: 'Languages',
     items: [
-      'Arabic (native)',
-      'English (professional)',
+      'English (native or bilingual)',
       'French (professional working)',
-      'Turkish (limited)',
+      'Arabic (native)',
+      'Turkish (limited working)',
     ],
-  },
-];
-
-export const highlights: Highlight[] = [
-  {
-    title: 'AI Hub: Enterprise AI Platform',
-    description:
-      'Owner of the architectural direction of AllianzGI’s AI platform. Golden-pathway templates for RAG and agentic AI, embedded governance, security scanning, and compliance controls.',
-    tech: ['Azure OpenAI', 'Semantic Kernel', 'Kubernetes', 'React', 'Flask'],
-  },
-  {
-    title: 'Enterprise MLOps Reference Framework',
-    description:
-      'Designed and implemented an enterprise MLOps framework across Azure Databricks, Data Lake, MLflow, and GitHub Enterprise, adopted by teams across the organization.',
-    tech: ['Azure Databricks', 'MLflow', 'Data Lake', 'GitHub Enterprise'],
-  },
-  {
-    title: 'AI Governance & DevSecOps',
-    description:
-      'Zero-trust principles and automated guardrails against prompt injection, data exfiltration, and agent tool misuse; resilience testing, observability, and FinOps for cloud-native AI environments, balancing innovation with enterprise risk management.',
-    tech: ['DevSecOps', 'CI/CD', 'FinOps', 'Compliance'],
   },
 ];
 
 export const experience: ExperienceItem[] = [
   {
-    role: 'VP · AI Domain Architect',
+    role: 'VP · Tech Lead & AI Domain Architect',
     company: 'Allianz Global Investors',
-    period: 'Sep 2026 - Present',
+    period: 'Feb 2025 - Present',
     location: 'Paris, France',
     highlights: [
-      'Own the entire AllianzGI AI domain architecture: the AI target architecture, building blocks, standards, artifacts, and the change process.',
-      'Set AI standards, component design, and release priorities, and decide which architecture gaps to close first.',
-      'Chair the AI design authority, which reviews solution designs and decides on exceptions; maintain reference architectures for RAG, agentic, and multi-agent systems, and integration standards such as MCP.',
-      'Act as technical lead for internal, offshore, and external engineers delivering AI foundation components, accountable for technical delivery of the roadmap: translate it into epics with clear technical direction, review designs and code, remove blockers, and own L3 escalations.',
-      'Set and enforce the engineering way of working, and stay hands-on with critical components: AI gateway, MCP, agents, orchestration, and sandboxes.',
-      'Keep the AI domain secure and compliant by design: protection against AI-specific attacks (prompt injection, data exfiltration, agent tool misuse), automated guardrails, policy as code (OPA), DSPM/AI-SPM integration, and audit-ready evidence for the EU AI Act, DORA, and GDPR.',
-      'Serve as technical counterpart to the technology organization, Allianz Group architecture, information security, and risk.',
-      'Steer external parties (frameworks, SDKs, vendors, consultants) through technical requirements, deliverable reviews, and build-vs-buy recommendations, and shape the future delivery mix of internal skills, partners, and cross-team synergies.',
-    ],
-  },
-  {
-    role: 'VP · AI Architect',
-    company: 'Allianz Global Investors',
-    period: 'Feb 2025 - Sep 2026',
-    location: 'Paris, France',
-    highlights: [
-      'Owned the architectural direction of AllianzGI’s AI Platform and AI Hub, driving the technical roadmap and shaping technology choices.',
-      'Enabled enterprise AI adoption through stakeholder engagement, knowledge-sharing forums, and communities of practice.',
-      'Developed golden-pathway application templates for RAG and agentic AI, with built-in governance and security controls.',
-      'Provided technical leadership to internal AI teams, offshore developers, and interns; conducted interviews and L3 escalations.',
-      'Implemented AI governance and security frameworks applying zero-trust principles to enterprise AI deployments.',
-      'Worked with enterprise architecture, information security, risk, and compliance teams to align AI solutions with the EU AI Act, DORA, and GDPR.',
-      'Researched emerging AI trends (agentic frameworks, coding agents, DevOps agents) alongside regulatory developments, and translated them into enterprise standards.',
+      'Own the AllianzGI AI domain architecture end to end: target architecture, building blocks, standards, the change process, and the technical roadmap of the AI Platform and AI Hub.',
+      'Set AI standards, component design and release priorities, decide which architecture gaps to close first, and set the engineering way of working.',
+      'Chair the AI design authority, which reviews solution designs and decides on exceptions; maintain the reference architectures for RAG, agentic and multi-agent systems, and standards such as MCP.',
+      'Lead internal, offshore and external engineers building the AI foundation; turn the roadmap into epics, review designs and code, remove blockers and own L3 escalations.',
+      'Stay hands-on with the critical components (AI gateway, MCP, agents, orchestration and sandboxes), and build golden-path templates for RAG and agentic AI with governance and security scanning built in.',
+      'Keep the domain secure and compliant by design: zero-trust principles, guardrails against prompt injection, data exfiltration and agent tool misuse, policy as code (OPA), DSPM / AI-SPM, and audit-ready evidence for the EU AI Act, DORA and GDPR.',
+      'Work as technical counterpart to Allianz Group architecture, information security and risk, and steer vendors and consultants through requirements, reviews and build-vs-buy decisions; shape the delivery mix of internal skills, partners and cross-team synergies.',
+      'Grow AI adoption through communities of practice and forums, mentor AI teams, offshore developers and interns, and turn emerging trends (agentic frameworks, coding agents, DevOps agents) into standards.',
     ],
   },
   {
     role: 'AVP · Cloud Solution Architect',
     company: 'Allianz Global Investors',
-    period: 'Oct 2023 - Feb 2025',
+    period: 'Jun 2022 - Feb 2025',
     location: 'Paris, France',
     highlights: [
-      'Implemented GenAI use-cases across the company using Azure OpenAI, Azure AI Search, Azure Functions, and Cosmos DB.',
-      'Contributor to defining the GenAI strategy and target operating model.',
-      'Delivered production Semantic Kernel implementations.',
+      'Delivered GenAI use cases on Azure OpenAI, AI Search, Functions and Cosmos DB, including production Semantic Kernel apps.',
+      "Helped define the company's GenAI strategy and target operating model.",
+      'Designed the MLOps reference framework on Databricks, Data Lake, MLflow and GitHub Enterprise, used company-wide.',
+      'Built a central data-delivery service for Azure data solutions and contributed to shared xOps workflows.',
+      'Defined enterprise-wide SDLC standards for collaboration workflow, release and test management.',
     ],
   },
   {
-    role: 'AVP · Senior Software Engineer',
-    company: 'Allianz Global Investors',
-    period: 'Jun 2022 - Oct 2023',
-    location: 'Paris, France',
-    highlights: [
-      'Defined enterprise-wide SDLC standards (collaboration workflow, release, and test management).',
-      'Designed the enterprise MLOps reference framework on Azure Databricks, Data Lake, MLflow, and GitHub Enterprise.',
-      'Built a centralized enterprise data-delivery service adopted across Azure data solutions.',
-      'Contributed to centralized xOps reusable workflows used by enterprise teams.',
-    ],
-  },
-  {
-    role: 'Senior Software Engineer (client: Allianz Global Investors)',
-    company: 'Capgemini',
-    period: 'Oct 2020 - Jun 2022',
+    role: 'Senior Software Engineer',
+    company: 'Capgemini · Clients: Allianz Global Investors, Airbus',
+    period: 'Oct 2019 - Jun 2022',
     location: 'Toulouse, France',
     highlights: [
-      'Cloud Center of Excellence: MLOps platform with Azure Databricks, MLflow, and Azure DevOps.',
-      'Data release pipelines with Azure Data Factory and Databricks; microservices deployed on Kubernetes.',
-      'Hybrid cloud: on-premise integration with Azure DevOps and GitHub Enterprise self-hosted runners.',
-      'Onboarded containerized Windows/Linux workloads to AKS via Azure DevOps and GitHub Actions.',
-    ],
-  },
-  {
-    role: 'Software Engineer (client: Airbus)',
-    company: 'Capgemini',
-    period: 'Oct 2019 - Oct 2020',
-    location: 'Toulouse, France',
-    highlights: [
-      'Delivered Airbus PCs XCheck, File Transfer Service (FTS+), Workstation Monitoring (AWM), and Tools Compliance Platform.',
+      'Built the Cloud Center of Excellence MLOps platform with Azure Databricks, MLflow and Azure DevOps.',
+      'Delivered data release pipelines with Azure Data Factory and Databricks, and microservices on Kubernetes.',
+      'Connected on-premises systems through Azure DevOps and GitHub Enterprise self-hosted runners, and onboarded Windows and Linux containers to AKS.',
+      'For Airbus, built .NET platforms: PCs XCheck, File Transfer Service (FTS+), Workstation Monitoring (AWM) and Tools Compliance.',
     ],
   },
   {
@@ -224,8 +195,8 @@ export const experience: ExperienceItem[] = [
     period: 'May 2018 - Sep 2019',
     location: 'Toulouse, France',
     highlights: [
-      'Designed data pipelines to ingest, enrich, and store Geo Big Data with Apache Spark, Java/Scala, Cassandra, Dataproc, and Docker.',
-      'Automated GCP deployments with bash and Python CLIs (Dataproc, Elasticsearch, ScyllaDB).',
+      'Designed pipelines to ingest, enrich and store geospatial big data with Spark, Java/Scala, Cassandra, Dataproc and Docker.',
+      'Wrote Bash and Python CLIs to automate GCP deployments (Dataproc, Elasticsearch, ScyllaDB).',
     ],
   },
   {
@@ -234,9 +205,8 @@ export const experience: ExperienceItem[] = [
     period: 'Dec 2014 - Aug 2017',
     location: 'Istanbul, Turkey',
     highlights: [
-      'Built B2C airline solutions and B2B/B2S platforms with ASP.NET MVC, MS SQL, Web API, and Redis.',
-      'Developed a ticket-generation solution based on templates using MongoDB.',
-      'Built a real-time chat and notification platform with SignalR, and a localization platform for the project.',
+      'Built B2C airline solutions and B2B / B2S platforms for tour operators with ASP.NET MVC, Web API, SQL Server and Redis.',
+      'Built template-based ticket generation on MongoDB, real-time chat and notifications with SignalR, and a localization platform.',
     ],
   },
   {
@@ -245,8 +215,8 @@ export const experience: ExperienceItem[] = [
     period: 'Jun 2014 - Nov 2014',
     location: 'Damascus, Syria',
     highlights: [
-      'Administered telecom platforms: SMSC, MMSC, CBS, Voice Mail, Voice SMS, Anti-Spam, ADD.',
-      'Automated archiving, backups, and reporting with Linux bash scripting; maintained Oracle, SQL Server, MySQL.',
+      'Administered telecom platforms (SMSC, MMSC, CBS, voice mail, voice SMS, anti-spam and ADD) and automated archiving, backups and reporting with Bash.',
+      'Maintained Oracle, SQL Server and MySQL databases.',
     ],
   },
   {
@@ -255,7 +225,7 @@ export const experience: ExperienceItem[] = [
     period: 'Oct 2012 - Dec 2013',
     location: 'Damascus, Syria',
     highlights: [
-      'Lectured in algorithms and programming (C#, VB.Net, Pascal, Delphi); ran the lab as professional trainer.',
+      'Taught algorithms and programming (C#, VB.NET, Pascal, Delphi) and ran the computer lab.',
       'Contributed to a collaborative grading system in C# and SQL Server.',
     ],
   },
@@ -326,6 +296,16 @@ export const certifications: Certification[] = [
     url: 'https://maven.com/wrap-up/b26bdae8',
   },
   {
+    name: 'Microsoft Certified Solutions Developer (MCSD): App Builder',
+    issuer: 'Microsoft',
+    vendor: 'microsoft',
+  },
+  {
+    name: 'MCSA: Web Applications',
+    issuer: 'Microsoft',
+    vendor: 'microsoft',
+  },
+  {
     name: 'Microsoft Certified Professional (MCPS)',
     issuer: 'Microsoft',
     vendor: 'microsoft',
@@ -334,6 +314,14 @@ export const certifications: Certification[] = [
     name: 'Programming in HTML5 with JavaScript and CSS3',
     issuer: 'Microsoft',
     vendor: 'microsoft',
+  },
+];
+
+export const awards: Award[] = [
+  {
+    title: 'Allianz GenAI Hackathon Winner',
+    detail: 'Most Creative and Innovative Solution',
+    date: 'Nov 2023',
   },
 ];
 

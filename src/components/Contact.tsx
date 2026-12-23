@@ -60,7 +60,7 @@ function SocialLink({ href, label, icon }: SocialProps) {
 
 export default function Contact() {
   return (
-    <section id="contact">
+    <section id="contact" style={{ background: 'var(--color-bg-subtle)' }}>
       <div className="container">
         <SectionTitle
           eyebrow="Correspondence"

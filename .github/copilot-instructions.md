@@ -23,7 +23,7 @@ It is a single-page React application built with Vite and TypeScript and deploye
 ## Structure
 
 - `src/main.tsx`: entry point; wraps `App` in `ThemeProvider`.
-- `src/App.tsx`: page composition in order: Header, Hero, About, Experience, Highlights, Skills,
+- `src/App.tsx`: page composition in order: Header, Hero, About, Experience, Skills,
   Education, Contact, Footer.
 - `src/data/portfolio.ts`: all site content and its TypeScript interfaces.
 - `src/components/`: one component per section, plus `SectionTitle`, `ConnectedNetwork` and `icons`.

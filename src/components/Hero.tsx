@@ -60,7 +60,7 @@ export default function Hero() {
             alignItems: 'center',
             justifyContent: 'center',
             gap: '0.75rem',
-            margin: '0 auto 2rem',
+            margin: '0 auto 2.5rem',
             color: 'var(--color-accent)',
           }}
         >
@@ -68,22 +68,6 @@ export default function Hero() {
           <span style={{ fontSize: '0.75rem', letterSpacing: '0.2em' }}>❖</span>
           <span style={{ width: '48px', height: '1px', background: 'currentColor' }} />
         </div>
-
-        <p
-          style={{
-            fontSize: '1.1rem',
-            maxWidth: '760px',
-            margin: '0 auto 2.5rem',
-            color: 'var(--color-text-soft)',
-            fontStyle: 'italic',
-          }}
-        >
-          {profile.tagline.map((line) => (
-            <span key={line} style={{ display: 'block' }}>
-              {line}
-            </span>
-          ))}
-        </p>
 
         <div
           style={{

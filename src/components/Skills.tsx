@@ -4,7 +4,7 @@ import { CompassIcon } from './icons';
 
 export default function Skills() {
   return (
-    <section id="skills">
+    <section id="skills" style={{ background: 'var(--color-bg-subtle)' }}>
       <div className="container">
         <SectionTitle
           eyebrow="Practice Areas"
